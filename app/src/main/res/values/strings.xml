@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">TP_Fragment</string>
+    <string name="labelFragment1">Bonjour, je suis le fragment 1</string>
+    <string name="labelFragment2">Bonjour, je suis le fragment 2</string>
+    <string name="btnFragment1">Fragment 1</string>
+    <string name="btnFragment2">Fragment 2</string>
+    <string name="btnPlus">+</string>
+    <string name="btnMinus">-</string>
+</resources>
