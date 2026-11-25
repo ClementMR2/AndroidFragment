@@ -26,8 +26,6 @@ class MainActivity : AppCompatActivity() {
         binding = DataBindingUtil.setContentView(this, R.layout.activity_main)
         binding.lifecycleOwner = this@MainActivity
 
-        binding.root.setBackgroundColor(Color.argb(255, 255, 255, 225))
-
         binding.btnFragment1.setOnClickListener {
             remplacerFragment(binding.fragmentContainerView, Fragment1())
         }
@@ -37,7 +35,7 @@ class MainActivity : AppCompatActivity() {
         }
     }
 
-    fun remplacerFragment(fragmentContainerView: FragmentContainerView, fragment: Fragment) {
+    private fun remplacerFragment(fragmentContainerView: FragmentContainerView, fragment: Fragment) {
         supportFragmentManager.beginTransaction().replace(fragmentContainerView.id, fragment).commit()
     }
 

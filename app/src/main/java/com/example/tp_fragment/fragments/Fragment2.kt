@@ -14,17 +14,10 @@ import com.example.tp_fragment.viewmodels.DataViewModel
 
 class Fragment2 : Fragment(R.layout.fragment_2)  {
     private lateinit var binding: Fragment2Binding
-    private lateinit var viewModelPartage: DataViewModel
 
     override fun onViewCreated(view: View, savedInstanceState: Bundle?) {
-        viewModelPartage = ViewModelProvider(requireActivity()).get(DataViewModel::class.java)
-
         binding = Fragment2Binding.bind(view)
         binding.lifecycleOwner = viewLifecycleOwner
-        binding.viewModelPartage = viewModelPartage
-
-        // Personnalisation
-        binding.root.setBackgroundColor(Color.LTGRAY)
 
     }
 }

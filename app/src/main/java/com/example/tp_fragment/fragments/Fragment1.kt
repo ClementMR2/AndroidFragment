@@ -2,7 +2,10 @@ package com.example.tp_fragment.fragments
 
 import android.graphics.Color
 import android.os.Bundle
+import android.util.Log
+import android.view.LayoutInflater
 import android.view.View
+import android.view.ViewGroup
 import android.widget.Toast
 import androidx.fragment.app.Fragment
 import androidx.lifecycle.ViewModelProvider
@@ -16,14 +19,14 @@ class Fragment1 : Fragment(R.layout.fragment_1) {
     private lateinit var viewModelPartage: DataViewModel
 
     override fun onViewCreated(view: View, savedInstanceState: Bundle?) {
+        Log.d("deb", "Fragment1")
         viewModelPartage = ViewModelProvider(requireActivity()).get(DataViewModel::class.java)
 
         binding = Fragment1Binding.bind(view)
         binding.lifecycleOwner = viewLifecycleOwner
         binding.viewModelPartage = viewModelPartage
 
-        // Personnalisation
-        binding.root.setBackgroundColor(Color.LTGRAY)
+        //binding.root.setBackgroundColor(Color.LTGRAY)
 
         binding.btnPlus.setOnClickListener {
             viewModelPartage.updateDataForBinding(DataForBinding(viewModelPartage.actuelDataForBinding().compteur+1))
